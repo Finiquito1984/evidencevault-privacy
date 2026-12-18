@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EvidenceVault – Política de Privacidade e Suporte</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>EvidenceVault – Política de Privacidade</h1>
+        <div style="font-size:14px;color:#5b6778">Provas de Chargeback para Stripe e Shopify • Atualizada em dezembro de 2026</div>
+      </div>
+      <div class="lang"><a href="../">English</a></div>
+    </header>
+
+    <h2>1. Processamento 100% Local e Seguro (PCI-Safe)</h2>
+    <p>O EvidenceVault funciona integralmente no seu browser, no separador aberto com sessão iniciada do Stripe Dashboard (<code>dashboard.stripe.com</code>) ou Shopify Admin (<code>admin.shopify.com</code>). Não utilizamos <strong>qualquer servidor externo</strong> para analisar disputas. Os dados das disputas, verificações Visa CE 3.0, auditorias Mastercard GMAP 2027, downloads PDF/JSON e histórico ficam guardados apenas localmente no seu browser.</p>
+    <p>O EvidenceVault nunca lê, guarda nem transmite números completos de cartão (PAN). Qualquer sequência numérica semelhante a cartão colada acidentalmente no importador CSV/JSON é ocultada automaticamente no browser.</p>
+
+    <h2>2. Permissões Explicadas</h2>
+    <ul>
+      <li><strong>activeTab e scripting</strong>: Lê a página de disputa aberta no Stripe Dashboard ou Shopify Admin apenas quando clica em <em>Analisar Disputa Atual</em>.</li>
+      <li><strong>storage</strong>: Guarda localmente no browser o histórico de disputas, o contador mensal gratuito e a marca opcional Pro para cabeçalhos PDF.</li>
+      <li><strong>Acesso a domínios</strong>: Limitado a <code>dashboard.stripe.com</code>, <code>admin.shopify.com</code> e <code>extensionpay.com</code> (apenas para validar subscrição Pro opcional).</li>
+      <li><strong>Permissão opcional</strong> (<code>api.web3forms.com</code>): Pedida apenas se optar por enviar uma mensagem pelo formulário de contacto.</li>
+    </ul>
+
+    <h2>3. Preços e Pagamentos (0% Comissão)</h2>
+    <p>O plano gratuito do EvidenceVault inclui análises ilimitadas, auditoria completa Visa CE 3.0 e Mastercard 2027 e até 2 dossiers de provas por mês. A subscrição Pro opcional (<strong>$9,99/mês ou $79/ano</strong>, 0% comissão) é processada via ExtensionPay e Stripe. O EvidenceVault nunca tem acesso aos dados do seu cartão.</p>
+
+    <h2>4. Retenção e Eliminação de Dados</h2>
+    <p>Todos os dados ficam guardados exclusivamente no armazenamento local do seu browser. Ao desinstalar a extensão ou limpar os dados do browser, toda a informação é removida de imediato.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0">Contacto e Suporte</h2>
+      <p>Tem alguma dúvida ou sugestão? Envie-nos uma mensagem através do formulário abaixo.</p>
+      <form id="contact-form" data-sent="Mensagem enviada." data-failed="Não foi enviada. Verifique os campos e tente novamente.">
+        <input id="website" class="hp" type="text" tabindex="-1" autocomplete="off">
+        <label>Assunto<input id="subject" type="text" required></label>
+        <label>O seu email para resposta (opcional)<input id="reply" type="email"></label>
+        <label>Mensagem<textarea id="message" required></textarea></label>
+        <button id="send" type="submit">Enviar mensagem</button>
+        <div id="status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <footer>EvidenceVault por ART Apps • Sem rastreamento, sem telemetria, sem anúncios.</footer>
+  </main>
+  <script src="../site-config.js"></script>
+  <script src="../form.js"></script>
+</body>
+</html>
